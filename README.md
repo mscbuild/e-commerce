@@ -6,7 +6,7 @@ Additionally, it has a unique email subscription section. It is a multipage resp
 
 Another special feature of this template is, it has SCSS files included. So, you can do further modifications. Last, but not the least, this free HTML5 e-commerce template has a plenty of modern technologies supporting it. jQuery, CSS animations are some examples. In addition to that, it uses the latest Bootstrap framework, Bootstrap 4. No doubt, this free Bootstrap template ensures responsiveness in all modern devices and browsers.
 
-<a href="https://moonflix-1wld.vercel.app/"><strong>➥ Live Demo</strong></a>
+<a href="https://themewagon.github.io/amado/"><strong>➥ Live Demo</strong></a>
 
 <p>&nbsp;</p>
 <h3>Notable Features</h3>
